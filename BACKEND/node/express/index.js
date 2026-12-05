@@ -1814,6 +1814,10 @@ app.get('/products',(req,res)=>{
 })
 })
 
+app.post('/create',(req,res)=>{
+    res.send(req.body)
+})
+
 app.use((req,res)=>{
     res.send('ERROR 404 : BAD REQUEST')
 })
