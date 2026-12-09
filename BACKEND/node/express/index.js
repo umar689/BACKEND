@@ -2,7 +2,7 @@ const express=require('express')
 
 const app=express()
 
-app.use(express.json()) //middleware for accepting JSON data
+app.use(express.json()) //middleware for accepting JSON data from req
 
 
 app.get('/',(req,res)=>{
