@@ -7,12 +7,15 @@ const connectDB=require("../src/config/DB.js")
 connectDB()
 
 app.post('/create',async(req,res)=>{
-    const {name,description}=req.body
-    const obj=await Notes.create({
-        name,description
-    })
-    res.send(obj)
+    try {    
+        const {name,description}=req.body
+        const obj=await Notes.create({
+            name,description
+        })
+        res.send(obj)
+    } catch (error) {
+        console.log(error)
+    }
 })
- 
 
 module.exports=app
