@@ -6,7 +6,7 @@ app.use(express.json())
 const connectDB=require("../src/config/DB.js")
 
 connectDB()
-const createNotes=require("./controllers/notes.contorller.js")
-app.post('/create',createNotes)
+const router=require("./routes/notes.route.js")
+app.use('/notes',router)
 
 module.exports=app
