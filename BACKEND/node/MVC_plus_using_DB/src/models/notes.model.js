@@ -9,6 +9,7 @@ const Noteschema=new mongoose.Schema({
     description:{
         type:String,
         required:true,
+        minLength:[20,"aur words add kr bhai"]
     }
 })
 
